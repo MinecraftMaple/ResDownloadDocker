@@ -5,6 +5,7 @@ Public download releases for Minecraft server resource packs.
 
 | Version | Download | SHA-1 |
 | --- | --- | --- |
+| 1.4.0 | `lemon-uhc/v1.4.0/LemonUHC.zip` | `d5ddc1ff9604a1c39a3698da891d01e9f33720f4` |
 | 1.3.1 | `lemon-uhc/v1.3.1/LemonUHC.zip` | `67697359b7c9288ae3b61ae2ced405df436a08b3` |
 | 1.3.0 | `lemon-uhc/v1.3.0/LemonUHC.zip` | `1f5ca770a1440e5329598667e18a0879311126b7` |
 | 1.2.1 | `lemon-uhc/v1.2.1/LemonUHC.zip` | `cbfdd07dfd81df65c0bcb449b66481727ab2f8ee` |
